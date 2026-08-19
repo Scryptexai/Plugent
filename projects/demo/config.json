@@ -1,0 +1,156 @@
+{
+  "projectName": "My Agent Team (Demo)",
+  "version": "0.1.0",
+  "providers": {
+    "openai": {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "openai-compatible",
+      "baseUrl": "https://api.openai.com/v1",
+      "tier": "premium",
+      "enabled": false
+    },
+    "anthropic": {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "anthropic",
+      "baseUrl": "https://api.anthropic.com",
+      "tier": "premium",
+      "enabled": false
+    },
+    "qwen": {
+      "id": "qwen",
+      "name": "Qwen (DashScope)",
+      "type": "openai-compatible",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "tier": "medium",
+      "enabled": false
+    },
+    "gemini": {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "type": "openai-compatible",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "tier": "medium",
+      "enabled": false
+    },
+    "grok": {
+      "id": "grok",
+      "name": "Grok (xAI)",
+      "type": "openai-compatible",
+      "baseUrl": "https://api.x.ai/v1",
+      "tier": "premium",
+      "enabled": false
+    },
+    "mock": {
+      "id": "mock",
+      "name": "Mock (keyless demo)",
+      "type": "mock",
+      "baseUrl": "mock://local",
+      "tier": "cheap",
+      "enabled": true
+    }
+  },
+  "agents": [
+    {
+      "id": "ceo",
+      "name": "CEO Agent",
+      "role": "ceo",
+      "skills": [
+        "web-search",
+        "subagent"
+      ],
+      "preset": "standard",
+      "provider": "mock",
+      "model": "mock-1"
+    },
+    {
+      "id": "cto",
+      "name": "CTO Agent",
+      "role": "cto",
+      "captain": "ceo",
+      "skills": [
+        "web-search",
+        "file-editor",
+        "code-mode"
+      ],
+      "preset": "standard"
+    },
+    {
+      "id": "cmo",
+      "name": "CMO Agent",
+      "role": "cmo",
+      "captain": "ceo",
+      "skills": [
+        "web-search"
+      ],
+      "preset": "standard"
+    },
+    {
+      "id": "product-owner",
+      "name": "Product Owner",
+      "role": "product-owner",
+      "captain": "ceo",
+      "skills": [
+        "office"
+      ],
+      "preset": "minimal"
+    },
+    {
+      "id": "dev",
+      "name": "Dev Agent",
+      "role": "dev",
+      "captain": "cto",
+      "skills": [
+        "file-editor",
+        "code-mode"
+      ],
+      "preset": "standard"
+    },
+    {
+      "id": "qa",
+      "name": "QA Agent",
+      "role": "qa",
+      "captain": "cto",
+      "skills": [
+        "file-editor",
+        "shell.exec"
+      ],
+      "preset": "standard"
+    },
+    {
+      "id": "content",
+      "name": "Content Agent",
+      "role": "content",
+      "captain": "cmo",
+      "skills": [
+        "file-editor",
+        "office"
+      ],
+      "preset": "standard"
+    },
+    {
+      "id": "social",
+      "name": "Social Agent",
+      "role": "social",
+      "captain": "cmo",
+      "skills": [
+        "web-search"
+      ],
+      "preset": "standard"
+    }
+  ],
+  "skills": [],
+  "plugins": [],
+  "server": {
+    "port": 3001,
+    "host": "0.0.0.0"
+  },
+  "telegram": {
+    "enabled": false
+  },
+  "circuitBreaker": {
+    "threshold": 0.8,
+    "cooldownMs": 120000
+  }
+}

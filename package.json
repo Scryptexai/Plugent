@@ -1,0 +1,31 @@
+{
+  "name": "plugent",
+  "version": "0.1.0",
+  "description": "Agent Orchestration Platform — Cordis-based, plug-and-play agent team orchestration with Telegram bot, dashboard, delegation & audit.",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "bin": {
+    "agent-platform-bootstrap": "./bin/agent-platform-bootstrap.js",
+    "agent-platform-start": "./bin/agent-platform-start.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "clean": "node scripts/clean.mjs",
+    "start": "node bin/agent-platform-start.js",
+    "demo": "node bin/agent-platform-start.js --project projects/demo",
+    "bootstrap": "node bin/agent-platform-bootstrap.js",
+    "typecheck": "node scripts/typecheck.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0"
+  }
+}

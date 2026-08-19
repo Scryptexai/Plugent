@@ -1,0 +1,26 @@
+[
+  {
+    "id": "standard",
+    "name": "Standard",
+    "description": "Full toolset — complete coding agent",
+    "tools": ["web.search", "file.read", "file.write", "file.edit", "file.search", "file.list", "shell.exec", "office.preview"]
+  },
+  {
+    "id": "code-mode",
+    "name": "Code Mode",
+    "description": "Code Mode SDK — multi-step orchestration",
+    "tools": ["code.mode", "file.read", "file.write", "shell.exec"]
+  },
+  {
+    "id": "minimal",
+    "name": "Minimal",
+    "description": "Bash + str_replace_editor — benchmarking",
+    "tools": ["shell.exec", "file.edit", "file.read"]
+  },
+  {
+    "id": "creator",
+    "name": "Creator",
+    "description": "Full toolset + runtime inspection — plugin development",
+    "tools": ["web.search", "file.read", "file.write", "file.edit", "file.search", "file.list", "shell.exec", "office.preview", "runtime.inspect", "subagent.spawn", "code.mode"]
+  }
+]

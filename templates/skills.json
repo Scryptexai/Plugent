@@ -1,0 +1,32 @@
+[
+  {
+    "id": "web-search",
+    "name": "Web Search",
+    "description": "Multi-engine search (Exa, DuckDuckGo, Bing, dll.)",
+    "tools": ["web.search"]
+  },
+  {
+    "id": "file-editor",
+    "name": "File Editor",
+    "description": "File editing, shell, file search",
+    "tools": ["file.read", "file.write", "file.edit", "file.list", "file.search", "shell.exec"]
+  },
+  {
+    "id": "office",
+    "name": "Office",
+    "description": "Office document editing (docx/pdf preview)",
+    "tools": ["office.preview"]
+  },
+  {
+    "id": "code-mode",
+    "name": "Code Mode",
+    "description": "TypeScript program generation untuk multi-step execution",
+    "tools": ["code.mode", "shell.exec"]
+  },
+  {
+    "id": "subagent",
+    "name": "Subagent",
+    "description": "Spawn child agents dengan model inheritance",
+    "tools": ["subagent.spawn"]
+  }
+]

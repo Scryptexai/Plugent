@@ -1,0 +1,66 @@
+[
+  {
+    "role": "ceo",
+    "name": "CEO Agent",
+    "description": "Orchestrator, decision maker, delegator",
+    "delegation": true,
+    "preset": "standard",
+    "defaultSkills": ["web-search", "subagent"]
+  },
+  {
+    "role": "cto",
+    "name": "CTO Agent",
+    "description": "Technical evaluation, architecture review",
+    "delegation": true,
+    "preset": "standard",
+    "defaultSkills": ["web-search", "file-editor", "code-mode"]
+  },
+  {
+    "role": "cmo",
+    "name": "CMO Agent",
+    "description": "Marketing strategy, content planning",
+    "delegation": true,
+    "preset": "standard",
+    "defaultSkills": ["web-search"]
+  },
+  {
+    "role": "dev",
+    "name": "Dev Agent",
+    "description": "Code implementation, testing",
+    "delegation": false,
+    "preset": "standard",
+    "defaultSkills": ["file-editor", "code-mode", "shell.exec"]
+  },
+  {
+    "role": "qa",
+    "name": "QA Agent",
+    "description": "Quality assurance, testing",
+    "delegation": false,
+    "preset": "standard",
+    "defaultSkills": ["file-editor", "shell.exec"]
+  },
+  {
+    "role": "product-owner",
+    "name": "Product Owner",
+    "description": "Product vision, backlog management",
+    "delegation": false,
+    "preset": "minimal",
+    "defaultSkills": ["office"]
+  },
+  {
+    "role": "content",
+    "name": "Content Agent",
+    "description": "Content creation, copywriting",
+    "delegation": false,
+    "preset": "standard",
+    "defaultSkills": ["file-editor", "office"]
+  },
+  {
+    "role": "social",
+    "name": "Social Agent",
+    "description": "Social media strategy & posting",
+    "delegation": false,
+    "preset": "standard",
+    "defaultSkills": ["web-search"]
+  }
+]

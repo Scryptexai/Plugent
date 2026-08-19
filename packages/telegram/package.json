@@ -1,0 +1,13 @@
+{
+  "name": "@plugent/telegram",
+  "version": "0.1.0",
+  "description": "Telegram bot interface for Plugent — the primary user interface.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@plugent/kernel": "^0.1.0",
+    "@plugent/forge": "^0.1.0",
+    "@plugent/runtime": "^0.1.0"
+  }
+}

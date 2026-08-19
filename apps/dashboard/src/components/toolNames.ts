@@ -1,0 +1,15 @@
+export const ALL_TOOL_NAMES = [
+  'web.search',
+  'file.read',
+  'file.write',
+  'file.edit',
+  'file.list',
+  'file.search',
+  'shell.exec',
+  'office.preview',
+  'code.mode',
+  'runtime.inspect',
+  'subagent.spawn',
+  'team.delegate',
+  'team.message',
+];

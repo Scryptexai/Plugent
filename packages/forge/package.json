@@ -1,0 +1,11 @@
+{
+  "name": "@plugent/forge",
+  "version": "0.1.0",
+  "description": "dsh-forge suite reimplemented as Cordis plugins: TeamHub, MailBridge, ModelRouter, Injector, SkillManager, AuditLog.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@plugent/kernel": "^0.1.0"
+  }
+}

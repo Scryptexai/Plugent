@@ -1,0 +1,14 @@
+{
+  "name": "@plugent/server",
+  "version": "0.1.0",
+  "description": "Dashboard server for Plugent — REST API, WebSocket real-time events, static dashboard hosting.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@plugent/kernel": "^0.1.0",
+    "@plugent/forge": "^0.1.0",
+    "@plugent/runtime": "^0.1.0",
+    "ws": "^8.18.0"
+  }
+}

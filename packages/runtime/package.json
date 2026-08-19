@@ -1,0 +1,12 @@
+{
+  "name": "@plugent/runtime",
+  "version": "0.1.0",
+  "description": "Agent Runtime for Plugent — agents, LLM loop, tools, templates, presets, delegation.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@plugent/kernel": "^0.1.0",
+    "@plugent/forge": "^0.1.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@plugent/kernel",
+  "version": "0.1.0",
+  "description": "Cordis kernel facade for Plugent — plugin loader, service container, typed event bus, reversible effects.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "cordis": "^3.18.1"
+  }
+}
